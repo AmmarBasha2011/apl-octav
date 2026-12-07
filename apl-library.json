@@ -1,0 +1,20 @@
+{
+  "name": "octav",
+  "package": "octav",
+  "version": "1.0.0",
+  "title": "مكتبة octav — مكتبة octav للغة APL للغة APL",
+  "description": "مكتبة octav للغة APL. كلمات عربية للغة APL تلف حزمة octav.",
+  "entry": "octav_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "octav"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "octav"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-octav"
+}
